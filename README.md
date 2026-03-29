@@ -11,12 +11,18 @@ An event-driven order processing agent that accepts a plain-English instruction,
 pip install -r requirements.txt
 ```
 
-**Step 2 — Start the server** (Terminal 1)
+**Step 2 — Initialize venv**
+```
+python -m venv venv
+.\venv\Scripts\activate
+```
+
+**Step 3 — Start the server** (Terminal 1)
 ```
 python run_server.py
 ```
 
-**Step 3 — Send requests interactively** (Terminal 2)
+**Step 4 — Send requests interactively** (Terminal 2)
 ```
 python run_tests.py
 ```
